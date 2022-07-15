@@ -7,3 +7,17 @@ Auth
 - 5010: api
 - 5011: postgres
 - 5012: ice
+## Run in developement
+### Auth
+Source car-renting-system/shared/scripts/compose.sh from root directory (/car-renting-system). 
+
+Windows: 
+```
+car-renting-system> .\shared\scripts\compose.bat
+```
+
+Linux (not tested):
+```
+car-renting-system> chmod u+x .\shared\scripts\compose.bat
+car-renting-system> source .\shared\scripts\compose.bat
+```
