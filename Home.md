@@ -9,6 +9,11 @@ Auth
 - 5012: ice
 ## Run in developement
 ### Auth
+To run tests and application outside docker, you need running postgresql database:
+```
+docker run -d -p 5011:5432 --name auth-postgres -e POSTGRES_PASSWORD=password postgres
+```
+
 Source car-renting-system/shared/scripts/compose.sh from root directory (/car-renting-system). 
 
 Windows: 
