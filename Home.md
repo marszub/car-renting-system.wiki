@@ -8,17 +8,19 @@ Auth
 - 5011: postgres
 - 5012: ice
 ## Run in developement
-Source car-renting-system/shared/scripts/compose.sh from root directory (/car-renting-system). 
+Source car-renting-system/shared/scripts/<microservice-name>.sh from root directory (/car-renting-system). Where ```<microservice-name>``` is one of: 
+- auth
+- cardb
 
 Windows: 
 ```shell
-car-renting-system> .\shared\scripts\compose.bat
+.\shared\scripts\<microservice-name>.bat
 ```
 
 Linux (not tested):
-```
-car-renting-system> chmod u+x .\shared\scripts\compose.bat
-car-renting-system> source .\shared\scripts\compose.bat
+```shell
+chmod u+x .\shared\scripts\compose.bat
+source .\shared\scripts\compose.bat
 ```
 
 ### Auth
