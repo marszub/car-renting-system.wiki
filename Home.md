@@ -11,7 +11,7 @@ Auth
 Source car-renting-system/shared/scripts/compose.sh from root directory (/car-renting-system). 
 
 Windows: 
-```
+```shell
 car-renting-system> .\shared\scripts\compose.bat
 ```
 
