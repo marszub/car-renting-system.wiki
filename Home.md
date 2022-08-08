@@ -7,6 +7,9 @@ Auth
 - 5010: api
 - 5011: postgres
 - 5012: ice
+CarDB
+- 5030: api
+- 5031: postgres
 ## Run in developement
 Source files ```car-renting-system/shared/scripts/<microservice-name>.bat``` from root directory (/car-renting-system). Where ```<microservice-name>``` is one of: 
 - ```auth```
