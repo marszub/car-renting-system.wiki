@@ -8,7 +8,7 @@ Auth
 - 5011: postgres
 - 5012: ice
 ## Run in developement
-Source ```car-renting-system/shared/scripts/<microservice-name>```.sh from root directory (/car-renting-system). Where ```<microservice-name>``` is one of: 
+Source ```car-renting-system/shared/scripts/<microservice-name>.bat``` from root directory (/car-renting-system). Where ```<microservice-name>``` is one of: 
 - ```auth```
 - ```cardb```
 
