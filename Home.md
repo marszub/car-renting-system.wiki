@@ -12,15 +12,15 @@ Source car-renting-system/shared/scripts/<microservice-name>.sh from root direct
 - auth
 - cardb
 
-Windows: 
-```shell
-.\shared\scripts\<microservice-name>.bat
+Windows example: 
+```
+.\shared\scripts\auth.bat
 ```
 
-Linux (not tested):
-```shell
-chmod u+x .\shared\scripts\compose.bat
-source .\shared\scripts\compose.bat
+Linux example (not tested):
+```
+chmod u+x .\shared\scripts\auth.bat
+source .\shared\scripts\auth.bat
 ```
 
 ### Auth
