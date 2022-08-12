@@ -32,3 +32,9 @@ To run tests and application outside docker, you need running postgresql databas
 ```
 docker run -d -p 5011:5432 --name auth-postgres -e POSTGRES_PASSWORD=password postgres
 ```
+
+### CarDB
+To run tests and application outside docker, you need running postgresql database:
+```
+docker run -d -p 5031:5432 --name cardb-postgres -e POSTGRES_PASSWORD=password -e POSTGRES_DB=cars postgres
+```
