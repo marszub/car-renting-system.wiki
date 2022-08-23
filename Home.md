@@ -38,3 +38,28 @@ To run tests and application outside docker, you need running postgresql databas
 ```
 docker run -d -p 5031:5432 --name cardb-postgres -e POSTGRES_PASSWORD=password -e POSTGRES_DB=cars postgres
 ```
+
+### Blockchain
+To run the simplest blockchain, you need docker image, run with this command:
+```
+docker run --detach --publish 5000:8545 trufflesuite/ganache-cli:latest --mnemonic "frog coin ten lottery sport awful broken extra call stereo police manual"
+```
+where:
+--mnemonic is a phrase used as a seed in the blockchain, provides predictable outcomes in generation (all our services are using generated addresses using this mnemonic
+
+To compile and deploy contracts you will need truffle:
+```
+npm install -g truffle
+```
+
+Then, in the directory with contracts (in our project /contracts) you need to run: 
+```
+truffle compile
+trufle migrate
+```
+This will deploy contracts to the blockchain specified in truffle-config.js (default: 127.0.0.1:5000)
+
+To run tests, you will need a running blockchain, deployed contracts, and finally:
+```
+truffle test
+```
