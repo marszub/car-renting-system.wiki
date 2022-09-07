@@ -63,3 +63,14 @@ To run tests, you will need a running blockchain, deployed contracts, and finall
 ```
 truffle test
 ```
+
+### web3j (compile contracts to java)
+First, compile the contracts using
+```
+truffle compile
+```
+Then, in the contracts\build\contracts, use the web3j as follows
+```
+web3j generate truffle --truffle-json=CONTRACT.json --outputDir=DIR --package=PACKAGE
+```
+where CONTRACT.json is your compiled contract, DIR is the save directory of the java file, and PACKAGE is chosen name of the java package
