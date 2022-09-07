@@ -55,7 +55,7 @@ npm install -g truffle
 Then, in the directory with contracts (in our project /contracts) you need to run: 
 ```
 truffle compile
-trufle migrate
+truffle migrate
 ```
 This will deploy contracts to the blockchain specified in truffle-config.js (default: 127.0.0.1:5000)
 
