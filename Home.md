@@ -32,6 +32,12 @@ chmod u+x .\shared\scripts\auth.bat
 source .\shared\scripts\auth.bat
 ```
 
+In addition to deploy all avaliable in docker microservices, source file ```car-renting-system/shared/scripts/launch.bat``` from root directory (/car-renting-system):
+
+```
+.\shared\scripts\launch.bat
+```
+
 ### Auth
 To run tests and application outside docker, you need running postgresql database:
 ```
