@@ -32,7 +32,7 @@ chmod u+x .\shared\scripts\auth.bat
 source .\shared\scripts\auth.bat
 ```
 
-In addition to deploy all avaliable in docker microservices, source file ```car-renting-system/shared/scripts/launch.bat``` from root directory (/car-renting-system):
+In addition to deploy all avaliable microservices on Windows, source file ```car-renting-system/shared/scripts/launch.bat``` from root directory (/car-renting-system):
 
 ```
 .\shared\scripts\launch.bat
