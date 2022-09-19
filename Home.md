@@ -11,6 +11,9 @@ Auth
 - 5011: postgres
 - 5012: ice
 
+Rental
+- 5020: api
+
 CarDB
 - 5030: api
 - 5031: postgres
@@ -20,6 +23,7 @@ Source files ```car-renting-system/shared/scripts/<microservice-name>.bat``` fro
 - ```blockchain```
 - ```cardb```
 - ```front```
+- ```rental```
 
 Windows example: 
 ```
