@@ -17,6 +17,13 @@ Rental
 CarDB
 - 5030: api
 - 5031: postgres
+
+Tarrif
+- 5041: api
+
+CarManager
+- 5050: api (WIP)
+
 ## Run in developement
 Source files ```car-renting-system/shared/scripts/<microservice-name>.bat``` from root directory (/car-renting-system). Where ```<microservice-name>``` is one of: 
 - ```auth```
