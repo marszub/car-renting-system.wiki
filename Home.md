@@ -19,7 +19,7 @@ CarDB
 - 5031: postgres
 
 Tarrif
-- 5040: api (previous: 5041)
+- 5040: api
 
 CarManager
 - 5050: api (WIP)
