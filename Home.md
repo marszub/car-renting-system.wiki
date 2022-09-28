@@ -31,6 +31,7 @@ Source files ```car-renting-system/shared/scripts/<microservice-name>.bat``` fro
 - ```cardb```
 - ```front```
 - ```rental```
+- ```tarrif```
 
 Windows example: 
 ```
