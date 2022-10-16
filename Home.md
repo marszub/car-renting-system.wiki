@@ -51,10 +51,10 @@ In addition to deploy all avaliable microservices on Windows, source file ```car
 .\shared\scripts\launch.bat
 ```
 
-This command can also be run with any number of arguments. It allows you to specify, microservices to skip. Example below: 
+This command can also be run with any number of arguments. It allows you to specify, microservices to skip. For more information run:
 
 ```
-.\shared\scripts\launch.bat -auth -cardb
+.\shared\scripts\launch.bat -h
 ```
 
 ### Auth
