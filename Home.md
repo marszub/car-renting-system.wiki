@@ -17,6 +17,7 @@ Rental
 CarDB
 - 5030: api
 - 5031: postgres
+- 5032: ice
 
 Tarrif
 - 5041: api
