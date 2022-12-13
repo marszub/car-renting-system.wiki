@@ -77,6 +77,14 @@ docker run --detach --publish 5000:8545 trufflesuite/ganache-cli:latest --mnemon
 where:
 --mnemonic is a phrase used as a seed in the blockchain, provides predictable outcomes in generation (all our services are using generated addresses using this mnemonic
 
+To run blockchain with set delay between blocks (simulating the real blockchain), run with this command:
+```
+docker run --detach --publish 5000:8545 trufflesuite/ganache-cli:latest --mnemonic "frog coin ten lottery sport awful broken extra call stereo police manual" --blockTime 60
+```
+where:
+--mnemonic is a phrase used as a seed in the blockchain, provides predictable outcomes in generation (all our services are using generated addresses using this mnemonic
+--blockTime number is a number of SECONDS it takes to mine a new block
+
 To compile and deploy contracts you will need truffle:
 ```
 npm install -g truffle
